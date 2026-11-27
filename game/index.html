@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Oven Break: Second Helping — Bake a Fake Turkey</title>
+<link href="data:," rel="icon">
+<style>
+  /* Dark kitchen wall behind the canvas; the game fills the middle. */
+  html, body { height: 100%; margin: 0; padding: 0; background-color: #241708; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Verdana, "Trebuchet MS", sans-serif; }
+  #wrap { text-align: center; margin: 0 auto; }
+  canvas { width: 1280px; height: 800px; max-width: 96vw; max-height: 92vh; display: block; background-color: #f7c873; border: 4px solid #c96a1e; border-radius: 10px; cursor: pointer; }
+  #keys { margin-top: 8px; font-size: 13px; letter-spacing: 0.4px; color: #f7c873; }
+  #keys b { color: #ffe9a8; font-weight: 700; }
+</style>
+</head>
+<body>
+<div id="wrap" role="main">
+  <canvas id="game" width="1280" height="800" role="img" aria-label="Oven Break game canvas"></canvas>
+  <div id="keys"><b>WASD / Arrows</b> move &nbsp;·&nbsp; <b>Shift</b> sprint (loud!) &nbsp;·&nbsp; <b>Space</b> hop / stoke the oven &nbsp;·&nbsp; <b>E</b> grab &nbsp;·&nbsp; <b>Q</b> toss corn &nbsp;·&nbsp; <b>F</b> feather cloak &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; <b>R</b> restart</div>
+</div>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
